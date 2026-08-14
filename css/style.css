@@ -1,0 +1,247 @@
+@import url("./fonts.css");
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+    text-decoration: none;
+    list-style: none;
+    font-weight: 500;
+}
+
+.container {
+    max-width: 1170px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+
+}
+
+body {
+    background: #F9F9F9;
+    min-width: 320px;
+}
+
+.header {
+    padding: 0;
+    margin: 0;
+    height: 75px;
+    background: #2D2D2D;
+}
+
+.header_nav {
+    display: flex;
+    align-items: center;
+    height: 75px;
+    justify-content: space-between;
+}
+
+.header_nav-list {
+    display: flex;
+    margin: 0 auto;
+    gap: 60px;
+}
+
+.header_nav-list_item-link {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.header_nav-logo {
+    color: #FFFFFF;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.header_icons {
+    display: flex;
+    gap: 20px;
+}
+
+.header_icons img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+
+}
+
+.banner {
+    background: url(../img/bg.png) no-repeat center bottom/cover;
+    height: 731px;
+    margin-top: 0;
+}
+
+.banner_wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.banner_title {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size:clamp(2.375rem, 1.01rem + 6.82vw, 6rem);
+    color: #FFFFFF;
+}
+
+.banner_link {
+    padding: 20px;
+    width: 199px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFFFFF;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #000000;
+    border-radius: 12px;
+}
+
+.about {
+    padding: 100px 0;
+}
+
+.about_title {
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.125rem, 0.607rem + 2.59vw, 2.5rem);
+    color: #303030;
+    margin-bottom: 40px;
+}
+
+.about_text {
+    max-width: 925px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.938rem, 0.82rem + 0.59vw, 1.25rem);
+    color: #303030;
+    line-height: 40px;
+}
+
+.collection {
+    padding: 0 100px;
+    margin: 80px 0 100px;
+}
+
+.collection_title {
+    text-align: center;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size:clamp(1.125rem, 0.796rem + 1.65vw, 2rem);
+    color: #303030;
+    margin-bottom: 80px;
+}
+
+
+.collection_wrap {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.collection_left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px ;
+    max-width: 555px;
+    width: 100%;
+}
+
+.collection_right {
+    max-width: 555px;
+    width: 100%;
+}
+
+.collection_right img {
+    width: 100%;
+}
+
+.collection_left-title {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 600;
+    font-size: clamp(1.125rem, 0.796rem + 1.65vw, 2rem);
+    color: #303030;
+}
+
+.collection_left-text {
+    max-width: 460px;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.688rem, 0.476rem + 1.06vw, 1.25rem);
+    color: #303030;
+}
+
+.collection_btn {
+    padding: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 75px;
+    background: #000000;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 12px;
+    font-family: " Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.footer {
+    padding: 70px 0;
+    background: #2D2D2D;
+}
+
+.footer_nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer_nav-list {
+    display: flex;
+    gap: 70px;
+}
+
+.footer_nav-list_item-link {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.footer_nav-logo {
+    color: #FFFFFF;
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.footer_icons {
+    display: flex;
+    gap: 20px;
+}
+
+.footer_icons img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
